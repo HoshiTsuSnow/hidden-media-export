@@ -1,0 +1,4 @@
+- insert:
+    - id: hidden-media-export
+      name: '@local/dsh-hidden-media-export'
+      config: {}

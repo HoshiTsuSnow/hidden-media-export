@@ -1,0 +1,11 @@
+[Desktop Entry]
+Type=Application
+Name=隐藏视频导出
+Name[en]=Hidden media export
+Comment=导出光盘或 ISO 镜像中被隐藏的视频
+Comment[en]=Export videos hidden inside CD/DVD discs and ISO images
+Exec=hidden-media-export --gui
+Icon=video-x-generic
+Terminal=false
+Categories=AudioVideo;Video;Utility;
+Keywords=cd;dvd;iso;joliet;export;video;

@@ -1,0 +1,20 @@
+# build outputs
+dist/
+*.exe
+*.zip
+*.tar.gz
+*.part
+
+# test fixtures and outputs
+dsh-plugin/test/test-hidden.iso
+dsh-plugin/test/out*/
+desktop-app/out*/
+linux-app/out*/
+_verify/
+_scratch/
+
+# runtime
+__pycache__/
+*.pyc
+node_modules/
+*.log

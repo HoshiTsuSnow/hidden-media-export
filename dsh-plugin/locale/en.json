@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Hidden media export",
+    "description": "Finds video files hidden inside a CD/DVD or ISO image and exports them to disk. Ask the assistant to export a drive such as E:, a folder on the disc, or an .iso path; it recognises ISO 9660/Joliet hiding, copies the media, and confirms MP4 playback. ISO 9660 only; reading a raw drive needs administrator rights."
+  }
+}
