@@ -1,3 +1,9 @@
+> **免责声明 / Disclaimer**
+>
+> 本项目（含源码、DSH 插件、Windows 桌面程序、Linux 程序及相关文档）仅供学习、研究与技术交流使用，请勿用于商业用途或任何非法目的。使用者应确保对相关光盘、镜像及其中的内容拥有合法权利，并自行承担因使用本项目产生的一切责任。本项目不分发任何受版权保护的视频内容；如权利人认为本项目侵犯其合法权益，请通过本仓库的 Issue 通知我们，我们将在接到通知并核实后及时对相关内容进行归档或删除。
+>
+> *This project (source code, DSH plugin, Windows desktop app, Linux program and their documentation) is provided for learning, research and technical exchange only. Do not use it for commercial or illegal purposes. You must ensure that you have the lawful right to access the discs, images and content involved, and you are solely responsible for your use of this project. This project does not distribute any copyrighted video content. If you believe it infringes your rights, please notify us through a GitHub Issue of this repository; the relevant content will be archived or removed promptly once the notice is received and verified.*
+
 # 隐藏视频导出（Hidden media export）
 
 一个 DeepSeek Harness 插件：把光盘或 ISO 镜像里"看不见"的视频直接导出来。
